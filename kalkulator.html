@@ -1,0 +1,79 @@
+<!--Kamalia Kurniasari -- 202432005-->
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Kalkulator Nilai</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="kalkulator.css">
+</head>
+<body>
+
+    <nav class="navbar">
+
+        <div class="brand">Portofolio Mahasiswa</div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Tentang Saya</a></li>
+            <li><a href="kalkulator.html" class="active">Kalkulator Nilai</a></li>
+        </ul>
+
+    </nav>
+
+    <div class="container">
+
+        <div class="calculator-card">
+
+            <h1>Kalkulator Nilai Akhir Semester</h1>
+
+            <div class="bobot">
+                <div>Tugas <strong>30%</strong></div>
+                <div>UTS <strong>30%</strong></div>
+                <div>UAS <strong>40%</strong></div>
+            </div>
+
+            <div id="error" class="error"></div>
+
+            <label>Nilai Tugas</label>
+            <input type="number" id="tugas" placeholder="Contoh: 85">
+
+            <label>Nilai UTS</label>
+            <input type="number" id="uts" placeholder="Contoh: 80">
+
+            <label>Nilai UAS</label>
+            <input type="number" id="uas" placeholder="Contoh: 90">
+
+            <button id="btnHitung">
+                Hitung Nilai
+            </button>
+
+            <div id="hasil" class="hasil">
+
+                <h2>Hasil Perhitungan</h2>
+
+                <p>
+                    Nilai Akhir :
+                    <span id="nilaiAkhir"></span>
+                </p>
+
+                <p>
+                    Grade :
+                    <span id="grade"></span>
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="kalkulator.js"></script>
+
+</body>
+</html>

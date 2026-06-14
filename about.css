@@ -1,0 +1,72 @@
+/* Kamalia Kurniasari -- 202432005 */
+.hero{
+    background:white;
+
+    border-radius:25px;
+
+    display:flex;
+    align-items:center;
+    gap:25px;
+
+    padding:30px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+.hero img{
+    width:170px;
+    height:170px;
+
+    object-fit:cover;
+
+    border-radius:50%;
+
+    border:5px solid #ffdbe8;
+}
+
+.hero-text h1{
+    color:#3f4b63;
+}
+
+.info{
+    margin:10px 0;
+    font-weight:500;
+}
+
+.skill-container{
+    margin-top:15px;
+}
+
+.skill{
+    display:inline-block;
+
+    margin:5px;
+    padding:8px 15px;
+
+    border-radius:30px;
+
+    background:#dceeff;
+
+    color:#3f4b63;
+
+    font-weight:500;
+}
+
+.harapan{
+    margin-left:20px;
+    margin-top:10px;
+}
+
+.harapan li{
+    margin-bottom:15px;
+    line-height:1.7;
+}
+
+@media(max-width:500px){
+
+    .hero{
+        flex-direction:column;
+        text-align:center;
+    }
+
+}
